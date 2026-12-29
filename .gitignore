@@ -1,0 +1,24 @@
+# Third-party binary framework (download via ./scripts/fetch-vlckit.sh)
+Vendor/VLCKit.xcframework/
+
+# Generated Xcode project & build artifacts
+DuoPlayer.xcodeproj/
+dist/
+build/
+DerivedData/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Local signing & device-specific scripts
+*.mobileprovision
+*.p12
+*.cer
+scripts/install-to-duo.zsh
+
+# macOS / editor noise
+.DS_Store
+xcuserdata/
+*.xcuserstate
